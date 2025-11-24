@@ -1,0 +1,1 @@
+{"version":1,"defects":{"LoginTest::testLoginGagal":4,"LoginTest::testLoginBerhasil":3},"times":{"LoginTest::testKosong":0.099,"LoginTest::testLoginGagal":0.043,"LoginTest::testLoginBerhasil":0.355}}
